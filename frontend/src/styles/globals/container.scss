@@ -1,0 +1,19 @@
+@use "./mixins" as *;
+
+.container {
+  width: 100%;
+ max-width: 1168px;
+//  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 56px;
+
+  @include vp-1023 {
+    max-width: 834px;
+    padding: 0 32px;
+  }
+
+  @include vp-767 {
+    max-width: 375px;
+    padding: 0 16px;
+  }
+}
